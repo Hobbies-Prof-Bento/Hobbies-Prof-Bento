@@ -105,7 +105,7 @@ Gosto de projetos que outras pessoas consigam fabricar: quase tudo o que faço t
 
 ### Contato
 
-<a href="https://www.linkedin.com/in/clistenes-bento-28430911b/"><img src="https://img.shields.io/badge/-Clistenes_Bento-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/cl%C3%ADstenes-grizafis-bento-28430911b/"><img src="https://img.shields.io/badge/-Clistenes_Bento-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://hobbies-prof-bento.github.io"><img src="https://img.shields.io/badge/-hobbies--prof--bento.github.io-1A1A2E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Site"/></a>
 <a href="https://www.youtube.com/@ClistenesBento"><img src="https://img.shields.io/badge/-Cl%C3%ADstenes_Bento-FF0000?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube"/></a>
 <a href="https://www.instagram.com/hobbies_prof_bento/"><img src="https://img.shields.io/badge/-@hobbies_prof_bento-E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"/></a>
