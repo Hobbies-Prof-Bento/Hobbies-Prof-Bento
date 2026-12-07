@@ -18,6 +18,7 @@ Gosto de projetos que outras pessoas consigam fabricar: quase tudo o que faço t
 
 | Projeto | O que é |
 |---|---|
+| [Laser Studio MetaBee](https://github.com/Hobbies-Prof-Bento/laser-studio) · [usar on-line](https://laser.plataforma-metabee.com.br) | Gera no navegador caixas, peças e gravações para cortadora a laser, com encaixes, vista 3D e arquivo de corte em SVG ou DXF |
 | [Girassom](https://github.com/Hobbies-Prof-Bento/girassom) | Brinquedo de luz e som que cresce com a criança: quatro botões que acendem, um botão giratório e oito jogos, dos 10 meses aos 5 anos |
 | [RALLY-RC 16](https://github.com/Hobbies-Prof-Bento/rally-rc) | Carrinho de rally imprimível pilotado pelo celular. Até cinco carros correm juntos, cada um no seu canal |
 | [Monstrinho](https://github.com/Hobbies-Prof-Bento/animatronic-tamagotchi) | Bichinho virtual de mesa com olhos OLED, som, cabeça que gira e bracinhos que dançam |
